@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 150" role="img" aria-labelledby="title desc">
+  <title id="title">Lepší svět - Daniel Macoun</title>
+  <desc id="desc">Značka Lepší svět ve světlé krémové barvě.</desc>
+  <style>
+    .mark { fill: none; stroke: #ECE8E1; stroke-width: 12; stroke-linecap: butt; stroke-linejoin: miter; }
+    .title { fill: #ECE8E1; font: 700 52px Georgia, "Times New Roman", serif; letter-spacing: 4px; }
+    .name { fill: #ECE8E1; font: 700 23px Arial, sans-serif; letter-spacing: 15px; }
+  </style>
+  <g transform="translate(68 74)">
+    <path class="mark" d="M0 -60 C7 -35 22 -20 48 -13"/>
+    <path class="mark" d="M52 -30 C34 -12 27 9 35 35"/>
+    <path class="mark" d="M52 30 C27 23 6 28 -13 48"/>
+    <path class="mark" d="M0 60 C-7 35 -22 20 -48 13"/>
+    <path class="mark" d="M-52 30 C-34 12 -27 -9 -35 -35"/>
+    <path class="mark" d="M-52 -30 C-27 -23 -6 -28 13 -48"/>
+    <circle cx="0" cy="0" r="9" fill="#ECE8E1"/>
+  </g>
+  <text class="title" x="152" y="68">LEPŠÍ SVĚT</text>
+  <text class="name" x="154" y="108">DANIEL MACOUN</text>
+</svg>

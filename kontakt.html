@@ -3,25 +3,27 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" type="image/svg+xml" href="images/favicon.svg">
 <title>Kontakt — Daniel Macoun</title>
+<meta name="description" content="Kontakt na Daniela Macouna. Email, sociální sítě a jednoduchý formulář pro zprávu.">
+<link rel="canonical" href="https://beta.danielmacoun.com/kontakt.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Kontakt — Daniel Macoun">
+<meta property="og:description" content="Napiš mi kvůli konzultaci, přednášce, pokecu, pivu, pozvání na akci nebo jen proto, že něco nedává smysl.">
+<meta property="og:image" content="https://beta.danielmacoun.com/images/daniel-portrait.jpg">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Tinos:ital,wght@0,400;0,700;1,400&family=Arimo:wght@400;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
 <header class="site-header">
   <div class="header-inner">
-    <a href="index.html" class="logo">
-      <svg class="logo-mark" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
-        <g stroke="#1D3142" stroke-width="8" stroke-linecap="round">
-          <path d="M50 50 L50 20"/><path d="M50 50 L74 34"/><path d="M50 50 L74 66"/>
-          <path d="M50 50 L50 80"/><path d="M50 50 L26 66"/><path d="M50 50 L26 34"/>
-        </g>
-      </svg>
-      Daniel Macoun
+    <a href="index.html" class="brand-logo-link" aria-label="Lepší svět - Daniel Macoun">
+      <img class="brand-logo-img" src="images/logo-lepsi-svet-navy.svg" alt="Lepší svět - Daniel Macoun">
     </a>
-        <nav class="main-nav">
+    <nav class="main-nav">
       <a href="index.html">Domů</a>
       <a href="clanky.html">Jdu se vypsat</a>
       <a href="kontakt.html" class="active">Kontakt</a>
@@ -33,13 +35,15 @@
   <div class="wrap">
     <div class="eyebrow">Kontakt</div>
     <h1>Chceš mě kontaktovat?</h1>
-    <p class="hero-lead">Ať už jde o konzultaci, přednášku, pokec, pivo, pozvání na akci nebo jen napsat, že něco nedává smysl — budu rád. Pokud jste firma či organizace, zanechte vzkaz přes formulář, vždy dávám vědět zpět.</p>
+    <p class="hero-lead">Ať už jde o konzultaci, přednášku, pokec, pivo, pozvání na akci nebo jen napsat, že něco nedává smysl - budu rád. Pokud jste firma či organizace, zanechte vzkaz přes formulář, vždy dávám vědět zpět.</p>
   </div>
 </section>
 
 <section class="alt">
-  <div class="wrap-wide contact-grid">
+  <div class="wrap-wide contact-layout">
     <div>
+      <h2>Nejjednodušší je napsat.</h2>
+      <p>Jsem mezi Plzní, Prahou, Horažďovicemi a online. Telefon neposílám veřejně, ale když dává smysl zavolat si, domluvíme se.</p>
       <div class="contact-item">
         <span class="label">Kde</span>
         Plzeň, Praha, Horažďovice
@@ -64,14 +68,15 @@
       </div>
     </div>
 
-    <div>
-      <img src="daniel-portrait.jpg" alt="Daniel Macoun" style="width:100%;max-width:340px;border-radius:4px;margin-bottom:24px;display:block;">
+    <div class="contact-panel">
+      <img class="contact-photo" src="images/daniel-portrait.jpg" alt="Daniel Macoun">
       <form class="contact-form" id="contact-form">
         <input type="text" name="name" placeholder="Jméno" required>
         <input type="email" name="email" placeholder="Email" required>
         <textarea name="message" placeholder="Co máš na srdci?" required></textarea>
         <button type="submit" class="btn" style="border:none;cursor:pointer;">Odeslat</button>
       </form>
+      <p style="margin:14px 0 0;font-size:0.85rem;color:rgba(29,49,66,0.72);">Formulář otevře e-mail s předvyplněnou zprávou.</p>
     </div>
   </div>
 </section>
@@ -80,8 +85,10 @@
   <div class="wrap-wide">
     <div class="footer-grid">
       <div>
-        <div class="logo" style="color:var(--white);">Daniel Macoun</div>
-        <p style="margin-top:10px;max-width:280px;color:rgba(250,248,245,0.65);">Plzeň, Praha, Horažďovice.</p>
+        <a href="index.html" class="footer-logo-link" aria-label="Lepší svět - Daniel Macoun">
+          <img class="footer-logo-img" src="images/logo-lepsi-svet-cream.svg" alt="Lepší svět - Daniel Macoun">
+        </a>
+        <p style="margin-top:10px;max-width:280px;color:rgba(236,232,225,0.65);">Plzeň, Praha, Horažďovice.</p>
       </div>
       <div class="footer-links">
         <a href="https://facebook.com/macoundaniel/">Facebook</a>
