@@ -644,3 +644,13 @@ footer.site-footer a { color: var(--white); }
 .family-card h3 { font-family: 'Tinos', Georgia, serif; font-weight: 400; font-size: 1.5rem; margin: 4px 0 8px; }
 .family-card h3 a { color: var(--navy); text-decoration: none; border-bottom: 1px solid var(--blue); }
 @media (max-width: 760px) { .family { grid-template-columns: 1fr; } }
+
+/* ===== Co ještě dělám (index.html) ===== */
+.extras { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 18px; margin-top: 28px; }
+.extra-card { display: block; background: var(--white); border: 1px solid rgba(29,49,66,0.12); border-radius: 4px; padding: 22px 24px; color: var(--navy); text-decoration: none; transition: border-color .2s, transform .2s; }
+.extra-card:hover, .extra-card:focus-visible { border-color: var(--navy); transform: translateY(-2px); }
+.extra-card h3 { font-family: 'Tinos', Georgia, serif; font-weight: 400; font-size: 1.5rem; margin: 4px 0 8px; }
+.extra-card p { font-size: 0.95rem; }
+.extra-link { display: inline-block; margin-top: 6px; font-weight: 700; font-size: 0.9rem; color: var(--blue); }
+@media (max-width: 760px) { .extras { grid-template-columns: 1fr; } }
+@media (prefers-reduced-motion: reduce) { .extra-card { transition: none; } }
